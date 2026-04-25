@@ -1,0 +1,18 @@
+# 사용자 환경 전용 — 절대 커밋 금지
+config.toml
+auth.json
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+history.jsonl
+sessions/
+logs/
+log/
+cache/
+tmp/
+.tmp/
+
+# OS 잡파일
+Thumbs.db
+.DS_Store
+desktop.ini
